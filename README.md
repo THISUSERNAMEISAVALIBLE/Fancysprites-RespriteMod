@@ -10,4 +10,22 @@ thanks to Tar Tary, 𝑶𝒄𝒆𝒂𝒏 𝑺𝒐𝒖𝒍 ~, FireFly - 萤火虫
 special thanks to Sunnly (shel) for providing a tool fix some of the sprite cuts the game prints in the pumpkins, And more for Tproplay for making a separate tool done in python in c# using the old tool as reference, In a way that's more practical and comfortable to use
 
 <div align="left">
+ <img src="Templates/Display1.png" alt="Display1">
+  <div align="left">
+ <img src="Templates/Display2.png" alt="Display2">
+<div align="left">
+  <img src="Templates/Dooms.png" alt="Dooms">
+<div align="left">
  <img src="Templates/Ingame.png" alt="Ingame">
+ <div align="left">
+ <img src="Templates/pumpkins1.png" alt="pumpkins1">
+  <div align="left">
+ <img src="Templates/gameplay1.png" alt="gameplay1">
+  <div align="left">
+ <img src="Templates/gameplay2.png" alt="gameplay2">
+  <div align="left">
+ <img src="Templates/gameplay3.png" alt="gameplay3">
+  <div align="left">
+ <img src="Templates/gameplay4.png" alt="gameplay4">
+  <div align="left">
+ <img src="Templates/gameplay5.png" alt="gameplay5">
