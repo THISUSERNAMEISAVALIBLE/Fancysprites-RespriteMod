@@ -1,5 +1,9 @@
-# Fancysprites-PVZFusion-Pumpkin-resprite-and-miscellaneous
-Resprite mod to enchance your PVZ Fusion gameplay, A texture mod based on the classic ancient concept of different carved faces for Pumpkin fusions, plus some extra little things. 
+<div align="center">
+  <img src="Templates/Fancysprites logo.png" width="150" alt="Fancysprites logo">
+  <h1 class="smooth-gradient">Fancysprites</h1>
+  <p><b>Fancysprites-PVZFusion-Pumpkin-resprite-and-miscellaneous!</b></p>
+
+A texture mod based on the classic ancient concept of different carved faces for Pumpkin fusions, plus some extra little things. 
 Want to enhance your gameplay? Try Fancysprites!
 
 thanks to Tar Tary, 𝑶𝒄𝒆𝒂𝒏 𝑺𝒐𝒖𝒍 ~, FireFly - 萤火虫, 𝒚𝒐𝒓𝒊𝒄𝒉𝒊 - 赖一  and others for supporting the mod with ideas testing and instructions
