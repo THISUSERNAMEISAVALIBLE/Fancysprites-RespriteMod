@@ -18,14 +18,14 @@ special thanks to Sunnly (shel) for providing a tool fix some of the sprite cuts
 <div align="left">
  <img src="Templates/Ingame.png" alt="Ingame">
  <div align="left">
- <img src="Templates/pumpkins1.png" alt="pumpkins1">
+ <img src="Templates/Pumpkins1.png" alt="pumpkins1">
   <div align="left">
- <img src="Templates/gameplay1.png" alt="gameplay1">
+ <img src="Templates/Gameplay1.png" alt="gameplay1">
   <div align="left">
- <img src="Templates/gameplay2.png" alt="gameplay2">
+ <img src="Templates/Gameplay2.png" alt="gameplay2">
   <div align="left">
- <img src="Templates/gameplay3.png" alt="gameplay3">
+ <img src="Templates/Gameplay3.png" alt="gameplay3">
   <div align="left">
- <img src="Templates/gameplay4.png" alt="gameplay4">
+ <img src="Templates/Gameplay4.png" alt="gameplay4">
   <div align="left">
- <img src="Templates/gameplay5.png" alt="gameplay5">
+ <img src="Templates/Gameplay5.png" alt="gameplay5">
