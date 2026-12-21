@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="Templates/Fancysprites logo.png" width="150" alt="Fancysprites logo">
-  <h1 class="smooth-gradient">Fancysprites</h1>
-  <p><b>Fancysprites-PVZFusion-Pumpkin-resprite-and-miscellaneous!</b></p>
+  <img src="Templates/Fancysprites logo.png" width="175" alt="Fancysprites logo">
+  <h1 class="smooth-gradient">Fancysprites: PVZFusion Pumpkin Resprite and miscellaneous!</h1>
+  <p><b></b></p>
 
 A texture mod based on the classic ancient concept of different carved faces for Pumpkin fusions, plus some extra little things. 
 Want to enhance your gameplay? Try Fancysprites!
